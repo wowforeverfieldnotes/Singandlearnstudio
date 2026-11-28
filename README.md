@@ -15,3 +15,4 @@ Fun learning songs for curious kids, starring Bolt the robot and Drip the water 
 - **The Water Cycle Song for Kids** – `videos/the-water-cycle-song.mp4` (4:02). Covers evaporation, condensation, precipitation and collection, with on-screen lyrics and a quiz.
 - **Photo-Synthesis! Photosynthesis Song for Kids** – `videos/photosynthesis-song.mp4` (4:01). Covers sunlight, chlorophyll, water, carbon dioxide, sugar and oxygen, with on-screen lyrics and Bolt the robot.
 - **Going Round Our Special Star: Solar System Song for Kids** – `videos/solar-system-song.mp4` (3:46). Covers the Sun and all eight planets, the asteroid belt, Pluto and the Kuiper Belt, and gravity, with on-screen lyrics, a quiz and Bolt the robot.
+- **Chomp, Gulp, Squeeze! Digestive System Song for Kids** – `videos/digestive-system-song.mp4` (3:47). Follows one bite from the mouth through the esophagus, stomach, small intestine and large intestine, with on-screen lyrics, a quiz and Bolt the robot.
