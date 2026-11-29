@@ -7,8 +7,8 @@ we're diving into the oceans of our world. Ready? Let's go!
 [Verse 1 – Our Ocean Planet]  
 Look at the Earth from way up high,  
 It's mostly blue, and here's the why:  
-Oceans cover about seventy percent,  
-That's a whole lot of water. Where'd the dry land go? It's spent!  
+Oceans cover most of our world, it's true,  
+About seventy percent is ocean blue!  
 Nearly all of Earth's water is salty sea,  
 About ninety-seven percent, wow-ee!  
 The salt comes from rocks that rivers wash down,  
@@ -29,8 +29,8 @@ It's the deepest too, with a trench so low,
 Mount Everest would fit, with room below!  
 The Atlantic's second, shaped like an S,  
 Between the Americas, Europe and Africa, yes!  
-And every year, it grows a little wide,  
-As fast as your fingernails grow, side by side!  
+And every year it grows a tiny bit wide,  
+As the seafloor spreads from side to side!  
 [Chorus]  
 Splash, splash, wave hello!  
 Five big oceans, here we go!  
@@ -48,7 +48,7 @@ Where penguins swim. Now isn't that nice?
 The Arctic's the smallest, way up north,  
 With sea ice drifting back and forth.  
 Polar bears hunt out on the frozen sea,  
-The chilliest ocean there could be!  
+The water's near freezing, as cold as can be!  
 [Verse 4 – Life in the Ocean]  
 The ocean's home to the biggest whale,  
 The blue whale, the biggest animal, from head to tail!  
