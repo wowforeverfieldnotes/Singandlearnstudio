@@ -22,3 +22,4 @@ Fun learning songs for curious kids, starring Bolt the robot and Drip the water 
 - `shorts/photosynthesis-short.mp4` – "How do plants make their own food?" (Photo-Synthesis! chorus)
 - `shorts/solar-system-sun-short.mp4` – "How many Earths could fit inside the Sun?" (Going Round Our Special Star, verse 1)
 - `shorts/digestive-chomp-short.mp4` – "Where does your food go?" (Chomp, Gulp, Squeeze! chorus)
+- `shorts/water-cycle-short.mp4` – "The Water Cycle Song! Sing along!" (The Water Cycle Song, verse 1 and chorus)
